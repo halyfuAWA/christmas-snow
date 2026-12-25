@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 打包产物（源码仓库不包含构建目录；exe 通过 Releases 发布）
+build/
+dist/
+*.spec.bak
+
+# 运行与测试临时数据
+.testdata/
+*.log
+
+# 工作区本地数据与本地工具
+.workbuddy/
+.tools/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

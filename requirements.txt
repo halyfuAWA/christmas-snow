@@ -1,0 +1,8 @@
+# 运行依赖（dist/ChristmasSnow.exe 已自带，无需安装）
+PySide6==6.12.1
+
+# 以下仅开发 / 资源生成 / 测试 / 打包时需要
+Pillow==13.0.0
+numpy==2.5.5
+imageio-ffmpeg==0.8.2
+pyinstaller==6.22.3

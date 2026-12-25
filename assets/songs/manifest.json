@@ -1,0 +1,28 @@
+{
+  "tracks": [
+    {
+      "file": "01_jingle_bells.mp3",
+      "title": "Jingle Bells · 铃儿响叮当",
+      "mood": "轻快雪橇版",
+      "duration": 108.15
+    },
+    {
+      "file": "02_silent_night.mp3",
+      "title": "Silent Night · 平安夜",
+      "mood": "八音盒摇篮版",
+      "duration": 93.2
+    },
+    {
+      "file": "03_deck_the_halls.mp3",
+      "title": "Deck the Halls · 装饰大厅",
+      "mood": "竖琴欢颂版",
+      "duration": 100.73
+    },
+    {
+      "file": "04_we_wish_you.mp3",
+      "title": "We Wish You a Merry Christmas",
+      "mood": "钟琴祝福版",
+      "duration": 72.95
+    }
+  ]
+}
